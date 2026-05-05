@@ -61,7 +61,8 @@ Catatan pengembang
 ![Dashboard Screenshot](Screenshot.png)
 
 Screenshot
-Gambar di atas menampilkan tampilan dashboard saat terhubung ke ESP32 (contoh data).
+
+- Gambar di atas menampilkan tampilan dashboard saat terhubung ke ESP32 (contoh data).
 
 Penulis
 - Azis Maulana Suhada (RAYDENFLY)
