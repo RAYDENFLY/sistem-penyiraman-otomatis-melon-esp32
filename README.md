@@ -57,5 +57,10 @@ Troubleshooting singkat
 Catatan pengembang
 - Server mengirimkan data via WebSocket setiap detik; ketika client baru terhubung, server mengisi label SSID pada halaman agar tampil nama AP yang benar.
 
+Screenshot
+![Dashboard Screenshot](Screenshot.png)
+
+Gambar di atas menampilkan tampilan dashboard saat terhubung ke ESP32 (contoh data).
+
 Penulis
 - Azis Maulana Suhada (RAYDENFLY)
